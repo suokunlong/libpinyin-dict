@@ -1294,6 +1294,25 @@
 美团外卖 mei'tuan'wai'mai
 代购 dai'gou
 闪购 shan'gou
+实线 shi'xian
+虚线 xu'xian
+臭味剂 chou'wei'ji
+防丢水剂 fang'diu'shui'ji
+默茨 mo'ci
+冯德莱恩 feng'de'lai'en
+拾光纪 shi'guang'ji
+时习之 shi'xi'zhi
+担责 dan'ze
+僵住 jiang'zhu
+勒庞 le'pang
+泪目 lei'mu
+调样 diao'yang
+潜航器 qian'hang'qi
+胡赛 hu'sai
+胡赛武装 hu'sai
+五孔 wu'kong
+五孔插座 wu'kong'cha'zu
+田本娜 tian'ben'na
 
 ## 中国媒体十大热词
 ## Top 10 Trending China Media Terms

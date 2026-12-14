@@ -4717,3 +4717,11 @@
 泾河路清真寺 jing'he'lu'qing'zhen'si
 七里店清真寺 qi'li'dian'qing'zhen'si
 贤太后庄清真寺 xian'tai'hou'zhuang'qing'zhen'si
+
+## 火车站名 Train Station Names
+荷泽东 he'ze'dong
+
+## 其他交通词汇
+顺风车 shun'feng'che
+报销单 bao'xiao'dan
+行程单 xing'cheng'dan

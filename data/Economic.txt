@@ -3554,6 +3554,17 @@
 东贝 dong'bei
 凌云 ling'yun
 
+## 其他公司名称 Other company names
+华意 hua'yi
+华意化工 hua'yi'hua'gong
+菏泽华意化工有限公司 he'ze'hua'yi'hua'gong'you'xian'gong'si
+波涛化工 bo'tao'hua'gong
+南通波涛化工有限公司 nan'tong'bo'tao'hua'gong'you'xian'gong'si
+鼎厨 ding'chu
+鼎厨食品 ding'chu'shi'pin
+江苏鼎厨食品有限公司 jiang'su'ding'chu'shi'pin'you'xian'gong'si
+辛德豪瑟 xin'de'hao'se
+
 ## 贸易
 ## Trade
 
