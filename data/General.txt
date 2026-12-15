@@ -1313,6 +1313,28 @@
 五孔 wu'kong
 五孔插座 wu'kong'cha'zu
 田本娜 tian'ben'na
+上溢 shang'yi
+上溢值 shang'yi'zhi
+下溢 xia'yi
+下溢值 xia'yi'zhi
+输入值 shu'ru'zhi
+饼状图 bing'zhuang'tu
+直方图 zhi'fang'tu
+箱数 xiang'shu
+求解器 qiu'jie'qi
+负值 fu'zhi
+非负值 fei'fu'zhi
+零值 ling'zhi
+非零值 fei'ling'zhi
+艾普西隆 ai'pu'xi'long
+上移 shang'yi
+下移 xia'yi
+挪移 nuo'yi
+挪位 nuo'wei
+移位 yi'wei
+位移 wei'yi
+抬头纸 tai'tou'zhi
+信头纸 xin'tou'zhi
 
 ## 中国媒体十大热词
 ## Top 10 Trending China Media Terms
