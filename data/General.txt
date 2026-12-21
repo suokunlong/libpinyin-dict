@@ -1335,6 +1335,25 @@
 位移 wei'yi
 抬头纸 tai'tou'zhi
 信头纸 xin'tou'zhi
+充电口 chong'dian'kou
+充电线 chong'dian'xian
+充电宝 chong'dian'bao
+充电接口 chong'dian'jie'kou
+绿巨能 lv'ju'neng
+锂离子 li'li'zi
+注能 zhu'neng
+电芯 dian'xin
+到货 dao'huo
+翘板 qiao'ban
+后板 hou'ban
+前板 qian'ban
+拧松 ning'song
+撬动 qiao'dong
+赋能 fu'neng
+使能 shi'neng
+电铬铁 dian'luo'tie
+顶个 ding'ge
+锡焊 xi'han
 
 ## 中国媒体十大热词
 ## Top 10 Trending China Media Terms

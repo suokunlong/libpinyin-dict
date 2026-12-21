@@ -521,6 +521,11 @@
 董秘 dong'mi
 寄售 ji'shou
 寄存 ji'cun
+原数值 yuan'shu'zhi
+原值 yuan'zhi
+调整后数值 tiao'zheng'hou'shu'zhi
+下浮 xia'fu
+下浮比例 xia'fu'bi'li
 
 ## 会计师事务所 (根据2016综合排名前百家整理)
 ## Accounting Firms (according to top100 list of year 2016)
